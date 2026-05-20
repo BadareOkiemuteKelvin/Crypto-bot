@@ -1,1 +1,1 @@
-# forex-bot
+# Crypto-bot
